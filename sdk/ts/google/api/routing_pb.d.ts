@@ -6,23 +6,23 @@
 import * as jspb from "google-protobuf";
 import * as google_protobuf_descriptor_pb from "google-protobuf/google/protobuf/descriptor_pb";
 
-export class Routing extends jspb.Message {
+export class RoutingRule extends jspb.Message {
   clearRoutingParametersList(): void;
   getRoutingParametersList(): Array<RoutingParameter>;
   setRoutingParametersList(value: Array<RoutingParameter>): void;
   addRoutingParameters(value?: RoutingParameter, index?: number): RoutingParameter;
 
   serializeBinary(): Uint8Array;
-  toObject(includeInstance?: boolean): Routing.AsObject;
-  static toObject(includeInstance: boolean, msg: Routing): Routing.AsObject;
+  toObject(includeInstance?: boolean): RoutingRule.AsObject;
+  static toObject(includeInstance: boolean, msg: RoutingRule): RoutingRule.AsObject;
   static extensions: {[key: number]: jspb.ExtensionFieldInfo<jspb.Message>};
   static extensionsBinary: {[key: number]: jspb.ExtensionFieldBinaryInfo<jspb.Message>};
-  static serializeBinaryToWriter(message: Routing, writer: jspb.BinaryWriter): void;
-  static deserializeBinary(bytes: Uint8Array): Routing;
-  static deserializeBinaryFromReader(message: Routing, reader: jspb.BinaryReader): Routing;
+  static serializeBinaryToWriter(message: RoutingRule, writer: jspb.BinaryWriter): void;
+  static deserializeBinary(bytes: Uint8Array): RoutingRule;
+  static deserializeBinaryFromReader(message: RoutingRule, reader: jspb.BinaryReader): RoutingRule;
 }
 
-export namespace Routing {
+export namespace RoutingRule {
   export type AsObject = {
     routingParametersList: Array<RoutingParameter.AsObject>,
   }
@@ -52,5 +52,5 @@ export namespace RoutingParameter {
   }
 }
 
-  export const routing: jspb.ExtensionFieldInfo<Routing>;
+  export const routing: jspb.ExtensionFieldInfo<RoutingRule>;
 

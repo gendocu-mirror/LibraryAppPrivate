@@ -37,7 +37,7 @@ func NewBookServiceClient(cc grpc.ClientConnInterface) BookServiceClient {
 
 func (c *bookServiceClient) ListBooks(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListBookResponse, error) {
 	out := new(ListBookResponse)
-	err := c.cc.Invoke(ctx, "/gendocu.sdk_generator.v3.BookService/ListBooks", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/gendocu.example.library_app.BookService/ListBooks", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -46,7 +46,7 @@ func (c *bookServiceClient) ListBooks(ctx context.Context, in *emptypb.Empty, op
 
 func (c *bookServiceClient) DeleteBook(ctx context.Context, in *DeleteBookRequest, opts ...grpc.CallOption) (*Book, error) {
 	out := new(Book)
-	err := c.cc.Invoke(ctx, "/gendocu.sdk_generator.v3.BookService/DeleteBook", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/gendocu.example.library_app.BookService/DeleteBook", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -55,7 +55,7 @@ func (c *bookServiceClient) DeleteBook(ctx context.Context, in *DeleteBookReques
 
 func (c *bookServiceClient) CreateBook(ctx context.Context, in *Book, opts ...grpc.CallOption) (*Book, error) {
 	out := new(Book)
-	err := c.cc.Invoke(ctx, "/gendocu.sdk_generator.v3.BookService/CreateBook", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/gendocu.example.library_app.BookService/CreateBook", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -111,7 +111,7 @@ func _BookService_ListBooks_Handler(srv interface{}, ctx context.Context, dec fu
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/gendocu.sdk_generator.v3.BookService/ListBooks",
+		FullMethod: "/gendocu.example.library_app.BookService/ListBooks",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(BookServiceServer).ListBooks(ctx, req.(*emptypb.Empty))
@@ -129,7 +129,7 @@ func _BookService_DeleteBook_Handler(srv interface{}, ctx context.Context, dec f
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/gendocu.sdk_generator.v3.BookService/DeleteBook",
+		FullMethod: "/gendocu.example.library_app.BookService/DeleteBook",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(BookServiceServer).DeleteBook(ctx, req.(*DeleteBookRequest))
@@ -147,7 +147,7 @@ func _BookService_CreateBook_Handler(srv interface{}, ctx context.Context, dec f
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/gendocu.sdk_generator.v3.BookService/CreateBook",
+		FullMethod: "/gendocu.example.library_app.BookService/CreateBook",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(BookServiceServer).CreateBook(ctx, req.(*Book))
@@ -159,7 +159,7 @@ func _BookService_CreateBook_Handler(srv interface{}, ctx context.Context, dec f
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var BookService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "gendocu.sdk_generator.v3.BookService",
+	ServiceName: "gendocu.example.library_app.BookService",
 	HandlerType: (*BookServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{

@@ -9,7 +9,7 @@ using pb = global::Google.Protobuf;
 using pbc = global::Google.Protobuf.Collections;
 using pbr = global::Google.Protobuf.Reflection;
 using scg = global::System.Collections.Generic;
-namespace Gendocu.SdkGenerator.V3 {
+namespace Gendocu.Example.LibraryApp {
 
   /// <summary>Holder for reflection information generated from service.proto</summary>
   public static partial class ServiceReflection {
@@ -24,28 +24,29 @@ namespace Gendocu.SdkGenerator.V3 {
     static ServiceReflection() {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
-            "Cg1zZXJ2aWNlLnByb3RvEhhnZW5kb2N1LnNka19nZW5lcmF0b3IudjMaG2dv",
-            "b2dsZS9wcm90b2J1Zi9lbXB0eS5wcm90byJAChFEZWxldGVCb29rUmVxdWVz",
-            "dBIOCgRpc2JuGAEgASgJSAASDwoFdGl0bGUYAiABKAlIAEIKCghzZWxlY3Rv",
-            "ciJBChBMaXN0Qm9va1Jlc3BvbnNlEi0KBWJvb2tzGAEgAygLMh4uZ2VuZG9j",
-            "dS5zZGtfZ2VuZXJhdG9yLnYzLkJvb2siVQoEQm9vaxIMCgRpc2JuGAEgASgJ",
-            "Eg0KBXRpdGxlGAIgASgJEjAKBmF1dGhvchgDIAEoCzIgLmdlbmRvY3Uuc2Rr",
-            "X2dlbmVyYXRvci52My5BdXRob3IiLwoGQXV0aG9yEhIKCmZpcnN0X25hbWUY",
-            "ASABKAkSEQoJbGFzdF9uYW1lGAIgASgJMocCCgtCb29rU2VydmljZRJPCglM",
-            "aXN0Qm9va3MSFi5nb29nbGUucHJvdG9idWYuRW1wdHkaKi5nZW5kb2N1LnNk",
-            "a19nZW5lcmF0b3IudjMuTGlzdEJvb2tSZXNwb25zZRJZCgpEZWxldGVCb29r",
-            "EisuZ2VuZG9jdS5zZGtfZ2VuZXJhdG9yLnYzLkRlbGV0ZUJvb2tSZXF1ZXN0",
-            "Gh4uZ2VuZG9jdS5zZGtfZ2VuZXJhdG9yLnYzLkJvb2sSTAoKQ3JlYXRlQm9v",
-            "axIeLmdlbmRvY3Uuc2RrX2dlbmVyYXRvci52My5Cb29rGh4uZ2VuZG9jdS5z",
-            "ZGtfZ2VuZXJhdG9yLnYzLkJvb2tCNlo0Z2l0LmdlbmRvY3UuY29tL2dlbmRv",
-            "Y3UvTGlicmFyeUFwcFByaXZhdGUuZ2l0L3Nkay9nb2IGcHJvdG8z"));
+            "Cg1zZXJ2aWNlLnByb3RvEhtnZW5kb2N1LmV4YW1wbGUubGlicmFyeV9hcHAa",
+            "G2dvb2dsZS9wcm90b2J1Zi9lbXB0eS5wcm90byJAChFEZWxldGVCb29rUmVx",
+            "dWVzdBIOCgRpc2JuGAEgASgJSAASDwoFdGl0bGUYAiABKAlIAEIKCghzZWxl",
+            "Y3RvciJEChBMaXN0Qm9va1Jlc3BvbnNlEjAKBWJvb2tzGAEgAygLMiEuZ2Vu",
+            "ZG9jdS5leGFtcGxlLmxpYnJhcnlfYXBwLkJvb2siWAoEQm9vaxIMCgRpc2Ju",
+            "GAEgASgJEg0KBXRpdGxlGAIgASgJEjMKBmF1dGhvchgDIAEoCzIjLmdlbmRv",
+            "Y3UuZXhhbXBsZS5saWJyYXJ5X2FwcC5BdXRob3IiLwoGQXV0aG9yEhIKCmZp",
+            "cnN0X25hbWUYASABKAkSEQoJbGFzdF9uYW1lGAIgASgJMpYCCgtCb29rU2Vy",
+            "dmljZRJSCglMaXN0Qm9va3MSFi5nb29nbGUucHJvdG9idWYuRW1wdHkaLS5n",
+            "ZW5kb2N1LmV4YW1wbGUubGlicmFyeV9hcHAuTGlzdEJvb2tSZXNwb25zZRJf",
+            "CgpEZWxldGVCb29rEi4uZ2VuZG9jdS5leGFtcGxlLmxpYnJhcnlfYXBwLkRl",
+            "bGV0ZUJvb2tSZXF1ZXN0GiEuZ2VuZG9jdS5leGFtcGxlLmxpYnJhcnlfYXBw",
+            "LkJvb2sSUgoKQ3JlYXRlQm9vaxIhLmdlbmRvY3UuZXhhbXBsZS5saWJyYXJ5",
+            "X2FwcC5Cb29rGiEuZ2VuZG9jdS5leGFtcGxlLmxpYnJhcnlfYXBwLkJvb2tC",
+            "Nlo0Z2l0LmdlbmRvY3UuY29tL2dlbmRvY3UvTGlicmFyeUFwcFByaXZhdGUu",
+            "Z2l0L3Nkay9nb2IGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Gendocu.SdkGenerator.V3.DeleteBookRequest), global::Gendocu.SdkGenerator.V3.DeleteBookRequest.Parser, new[]{ "Isbn", "Title" }, new[]{ "Selector" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Gendocu.SdkGenerator.V3.ListBookResponse), global::Gendocu.SdkGenerator.V3.ListBookResponse.Parser, new[]{ "Books" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Gendocu.SdkGenerator.V3.Book), global::Gendocu.SdkGenerator.V3.Book.Parser, new[]{ "Isbn", "Title", "Author" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Gendocu.SdkGenerator.V3.Author), global::Gendocu.SdkGenerator.V3.Author.Parser, new[]{ "FirstName", "LastName" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Gendocu.Example.LibraryApp.DeleteBookRequest), global::Gendocu.Example.LibraryApp.DeleteBookRequest.Parser, new[]{ "Isbn", "Title" }, new[]{ "Selector" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Gendocu.Example.LibraryApp.ListBookResponse), global::Gendocu.Example.LibraryApp.ListBookResponse.Parser, new[]{ "Books" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Gendocu.Example.LibraryApp.Book), global::Gendocu.Example.LibraryApp.Book.Parser, new[]{ "Isbn", "Title", "Author" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Gendocu.Example.LibraryApp.Author), global::Gendocu.Example.LibraryApp.Author.Parser, new[]{ "FirstName", "LastName" }, null, null, null, null)
           }));
     }
     #endregion
@@ -69,7 +70,7 @@ namespace Gendocu.SdkGenerator.V3 {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Gendocu.SdkGenerator.V3.ServiceReflection.Descriptor.MessageTypes[0]; }
+      get { return global::Gendocu.Example.LibraryApp.ServiceReflection.Descriptor.MessageTypes[0]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -321,7 +322,7 @@ namespace Gendocu.SdkGenerator.V3 {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Gendocu.SdkGenerator.V3.ServiceReflection.Descriptor.MessageTypes[1]; }
+      get { return global::Gendocu.Example.LibraryApp.ServiceReflection.Descriptor.MessageTypes[1]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -349,11 +350,11 @@ namespace Gendocu.SdkGenerator.V3 {
 
     /// <summary>Field number for the "books" field.</summary>
     public const int BooksFieldNumber = 1;
-    private static readonly pb::FieldCodec<global::Gendocu.SdkGenerator.V3.Book> _repeated_books_codec
-        = pb::FieldCodec.ForMessage(10, global::Gendocu.SdkGenerator.V3.Book.Parser);
-    private readonly pbc::RepeatedField<global::Gendocu.SdkGenerator.V3.Book> books_ = new pbc::RepeatedField<global::Gendocu.SdkGenerator.V3.Book>();
+    private static readonly pb::FieldCodec<global::Gendocu.Example.LibraryApp.Book> _repeated_books_codec
+        = pb::FieldCodec.ForMessage(10, global::Gendocu.Example.LibraryApp.Book.Parser);
+    private readonly pbc::RepeatedField<global::Gendocu.Example.LibraryApp.Book> books_ = new pbc::RepeatedField<global::Gendocu.Example.LibraryApp.Book>();
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public pbc::RepeatedField<global::Gendocu.SdkGenerator.V3.Book> Books {
+    public pbc::RepeatedField<global::Gendocu.Example.LibraryApp.Book> Books {
       get { return books_; }
     }
 
@@ -486,7 +487,7 @@ namespace Gendocu.SdkGenerator.V3 {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Gendocu.SdkGenerator.V3.ServiceReflection.Descriptor.MessageTypes[2]; }
+      get { return global::Gendocu.Example.LibraryApp.ServiceReflection.Descriptor.MessageTypes[2]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -541,12 +542,12 @@ namespace Gendocu.SdkGenerator.V3 {
 
     /// <summary>Field number for the "author" field.</summary>
     public const int AuthorFieldNumber = 3;
-    private global::Gendocu.SdkGenerator.V3.Author author_;
+    private global::Gendocu.Example.LibraryApp.Author author_;
     /// <summary>
     /// single book author
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::Gendocu.SdkGenerator.V3.Author Author {
+    public global::Gendocu.Example.LibraryApp.Author Author {
       get { return author_; }
       set {
         author_ = value;
@@ -664,7 +665,7 @@ namespace Gendocu.SdkGenerator.V3 {
       }
       if (other.author_ != null) {
         if (author_ == null) {
-          Author = new global::Gendocu.SdkGenerator.V3.Author();
+          Author = new global::Gendocu.Example.LibraryApp.Author();
         }
         Author.MergeFrom(other.Author);
       }
@@ -692,7 +693,7 @@ namespace Gendocu.SdkGenerator.V3 {
           }
           case 26: {
             if (author_ == null) {
-              Author = new global::Gendocu.SdkGenerator.V3.Author();
+              Author = new global::Gendocu.Example.LibraryApp.Author();
             }
             input.ReadMessage(Author);
             break;
@@ -721,7 +722,7 @@ namespace Gendocu.SdkGenerator.V3 {
           }
           case 26: {
             if (author_ == null) {
-              Author = new global::Gendocu.SdkGenerator.V3.Author();
+              Author = new global::Gendocu.Example.LibraryApp.Author();
             }
             input.ReadMessage(Author);
             break;
@@ -748,7 +749,7 @@ namespace Gendocu.SdkGenerator.V3 {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Gendocu.SdkGenerator.V3.ServiceReflection.Descriptor.MessageTypes[3]; }
+      get { return global::Gendocu.Example.LibraryApp.ServiceReflection.Descriptor.MessageTypes[3]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

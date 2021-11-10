@@ -16,11 +16,11 @@ from google.protobuf import empty_pb2 as google_dot_protobuf_dot_empty__pb2
 
 DESCRIPTOR = _descriptor.FileDescriptor(
   name='service.proto',
-  package='gendocu.sdk_generator.v3',
+  package='gendocu.example.library_app',
   syntax='proto3',
   serialized_options=b'Z4git.gendocu.com/gendocu/LibraryAppPrivate.git/sdk/go',
   create_key=_descriptor._internal_create_key,
-  serialized_pb=b'\n\rservice.proto\x12\x18gendocu.sdk_generator.v3\x1a\x1bgoogle/protobuf/empty.proto\"@\n\x11\x44\x65leteBookRequest\x12\x0e\n\x04isbn\x18\x01 \x01(\tH\x00\x12\x0f\n\x05title\x18\x02 \x01(\tH\x00\x42\n\n\x08selector\"A\n\x10ListBookResponse\x12-\n\x05\x62ooks\x18\x01 \x03(\x0b\x32\x1e.gendocu.sdk_generator.v3.Book\"U\n\x04\x42ook\x12\x0c\n\x04isbn\x18\x01 \x01(\t\x12\r\n\x05title\x18\x02 \x01(\t\x12\x30\n\x06\x61uthor\x18\x03 \x01(\x0b\x32 .gendocu.sdk_generator.v3.Author\"/\n\x06\x41uthor\x12\x12\n\nfirst_name\x18\x01 \x01(\t\x12\x11\n\tlast_name\x18\x02 \x01(\t2\x87\x02\n\x0b\x42ookService\x12O\n\tListBooks\x12\x16.google.protobuf.Empty\x1a*.gendocu.sdk_generator.v3.ListBookResponse\x12Y\n\nDeleteBook\x12+.gendocu.sdk_generator.v3.DeleteBookRequest\x1a\x1e.gendocu.sdk_generator.v3.Book\x12L\n\nCreateBook\x12\x1e.gendocu.sdk_generator.v3.Book\x1a\x1e.gendocu.sdk_generator.v3.BookB6Z4git.gendocu.com/gendocu/LibraryAppPrivate.git/sdk/gob\x06proto3'
+  serialized_pb=b'\n\rservice.proto\x12\x1bgendocu.example.library_app\x1a\x1bgoogle/protobuf/empty.proto\"@\n\x11\x44\x65leteBookRequest\x12\x0e\n\x04isbn\x18\x01 \x01(\tH\x00\x12\x0f\n\x05title\x18\x02 \x01(\tH\x00\x42\n\n\x08selector\"D\n\x10ListBookResponse\x12\x30\n\x05\x62ooks\x18\x01 \x03(\x0b\x32!.gendocu.example.library_app.Book\"X\n\x04\x42ook\x12\x0c\n\x04isbn\x18\x01 \x01(\t\x12\r\n\x05title\x18\x02 \x01(\t\x12\x33\n\x06\x61uthor\x18\x03 \x01(\x0b\x32#.gendocu.example.library_app.Author\"/\n\x06\x41uthor\x12\x12\n\nfirst_name\x18\x01 \x01(\t\x12\x11\n\tlast_name\x18\x02 \x01(\t2\x96\x02\n\x0b\x42ookService\x12R\n\tListBooks\x12\x16.google.protobuf.Empty\x1a-.gendocu.example.library_app.ListBookResponse\x12_\n\nDeleteBook\x12..gendocu.example.library_app.DeleteBookRequest\x1a!.gendocu.example.library_app.Book\x12R\n\nCreateBook\x12!.gendocu.example.library_app.Book\x1a!.gendocu.example.library_app.BookB6Z4git.gendocu.com/gendocu/LibraryAppPrivate.git/sdk/gob\x06proto3'
   ,
   dependencies=[google_dot_protobuf_dot_empty__pb2.DESCRIPTOR,])
 
@@ -29,21 +29,21 @@ DESCRIPTOR = _descriptor.FileDescriptor(
 
 _DELETEBOOKREQUEST = _descriptor.Descriptor(
   name='DeleteBookRequest',
-  full_name='gendocu.sdk_generator.v3.DeleteBookRequest',
+  full_name='gendocu.example.library_app.DeleteBookRequest',
   filename=None,
   file=DESCRIPTOR,
   containing_type=None,
   create_key=_descriptor._internal_create_key,
   fields=[
     _descriptor.FieldDescriptor(
-      name='isbn', full_name='gendocu.sdk_generator.v3.DeleteBookRequest.isbn', index=0,
+      name='isbn', full_name='gendocu.example.library_app.DeleteBookRequest.isbn', index=0,
       number=1, type=9, cpp_type=9, label=1,
       has_default_value=False, default_value=b"".decode('utf-8'),
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR,  create_key=_descriptor._internal_create_key),
     _descriptor.FieldDescriptor(
-      name='title', full_name='gendocu.sdk_generator.v3.DeleteBookRequest.title', index=1,
+      name='title', full_name='gendocu.example.library_app.DeleteBookRequest.title', index=1,
       number=2, type=9, cpp_type=9, label=1,
       has_default_value=False, default_value=b"".decode('utf-8'),
       message_type=None, enum_type=None, containing_type=None,
@@ -61,26 +61,26 @@ _DELETEBOOKREQUEST = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
     _descriptor.OneofDescriptor(
-      name='selector', full_name='gendocu.sdk_generator.v3.DeleteBookRequest.selector',
+      name='selector', full_name='gendocu.example.library_app.DeleteBookRequest.selector',
       index=0, containing_type=None,
       create_key=_descriptor._internal_create_key,
     fields=[]),
   ],
-  serialized_start=72,
-  serialized_end=136,
+  serialized_start=75,
+  serialized_end=139,
 )
 
 
 _LISTBOOKRESPONSE = _descriptor.Descriptor(
   name='ListBookResponse',
-  full_name='gendocu.sdk_generator.v3.ListBookResponse',
+  full_name='gendocu.example.library_app.ListBookResponse',
   filename=None,
   file=DESCRIPTOR,
   containing_type=None,
   create_key=_descriptor._internal_create_key,
   fields=[
     _descriptor.FieldDescriptor(
-      name='books', full_name='gendocu.sdk_generator.v3.ListBookResponse.books', index=0,
+      name='books', full_name='gendocu.example.library_app.ListBookResponse.books', index=0,
       number=1, type=11, cpp_type=10, label=3,
       has_default_value=False, default_value=[],
       message_type=None, enum_type=None, containing_type=None,
@@ -98,35 +98,35 @@ _LISTBOOKRESPONSE = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=138,
-  serialized_end=203,
+  serialized_start=141,
+  serialized_end=209,
 )
 
 
 _BOOK = _descriptor.Descriptor(
   name='Book',
-  full_name='gendocu.sdk_generator.v3.Book',
+  full_name='gendocu.example.library_app.Book',
   filename=None,
   file=DESCRIPTOR,
   containing_type=None,
   create_key=_descriptor._internal_create_key,
   fields=[
     _descriptor.FieldDescriptor(
-      name='isbn', full_name='gendocu.sdk_generator.v3.Book.isbn', index=0,
+      name='isbn', full_name='gendocu.example.library_app.Book.isbn', index=0,
       number=1, type=9, cpp_type=9, label=1,
       has_default_value=False, default_value=b"".decode('utf-8'),
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR,  create_key=_descriptor._internal_create_key),
     _descriptor.FieldDescriptor(
-      name='title', full_name='gendocu.sdk_generator.v3.Book.title', index=1,
+      name='title', full_name='gendocu.example.library_app.Book.title', index=1,
       number=2, type=9, cpp_type=9, label=1,
       has_default_value=False, default_value=b"".decode('utf-8'),
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR,  create_key=_descriptor._internal_create_key),
     _descriptor.FieldDescriptor(
-      name='author', full_name='gendocu.sdk_generator.v3.Book.author', index=2,
+      name='author', full_name='gendocu.example.library_app.Book.author', index=2,
       number=3, type=11, cpp_type=10, label=1,
       has_default_value=False, default_value=None,
       message_type=None, enum_type=None, containing_type=None,
@@ -144,28 +144,28 @@ _BOOK = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=205,
-  serialized_end=290,
+  serialized_start=211,
+  serialized_end=299,
 )
 
 
 _AUTHOR = _descriptor.Descriptor(
   name='Author',
-  full_name='gendocu.sdk_generator.v3.Author',
+  full_name='gendocu.example.library_app.Author',
   filename=None,
   file=DESCRIPTOR,
   containing_type=None,
   create_key=_descriptor._internal_create_key,
   fields=[
     _descriptor.FieldDescriptor(
-      name='first_name', full_name='gendocu.sdk_generator.v3.Author.first_name', index=0,
+      name='first_name', full_name='gendocu.example.library_app.Author.first_name', index=0,
       number=1, type=9, cpp_type=9, label=1,
       has_default_value=False, default_value=b"".decode('utf-8'),
       message_type=None, enum_type=None, containing_type=None,
       is_extension=False, extension_scope=None,
       serialized_options=None, file=DESCRIPTOR,  create_key=_descriptor._internal_create_key),
     _descriptor.FieldDescriptor(
-      name='last_name', full_name='gendocu.sdk_generator.v3.Author.last_name', index=1,
+      name='last_name', full_name='gendocu.example.library_app.Author.last_name', index=1,
       number=2, type=9, cpp_type=9, label=1,
       has_default_value=False, default_value=b"".decode('utf-8'),
       message_type=None, enum_type=None, containing_type=None,
@@ -183,8 +183,8 @@ _AUTHOR = _descriptor.Descriptor(
   extension_ranges=[],
   oneofs=[
   ],
-  serialized_start=292,
-  serialized_end=339,
+  serialized_start=301,
+  serialized_end=348,
 )
 
 _DELETEBOOKREQUEST.oneofs_by_name['selector'].fields.append(
@@ -204,28 +204,28 @@ _sym_db.RegisterFileDescriptor(DESCRIPTOR)
 DeleteBookRequest = _reflection.GeneratedProtocolMessageType('DeleteBookRequest', (_message.Message,), {
   'DESCRIPTOR' : _DELETEBOOKREQUEST,
   '__module__' : 'service_pb2'
-  # @@protoc_insertion_point(class_scope:gendocu.sdk_generator.v3.DeleteBookRequest)
+  # @@protoc_insertion_point(class_scope:gendocu.example.library_app.DeleteBookRequest)
   })
 _sym_db.RegisterMessage(DeleteBookRequest)
 
 ListBookResponse = _reflection.GeneratedProtocolMessageType('ListBookResponse', (_message.Message,), {
   'DESCRIPTOR' : _LISTBOOKRESPONSE,
   '__module__' : 'service_pb2'
-  # @@protoc_insertion_point(class_scope:gendocu.sdk_generator.v3.ListBookResponse)
+  # @@protoc_insertion_point(class_scope:gendocu.example.library_app.ListBookResponse)
   })
 _sym_db.RegisterMessage(ListBookResponse)
 
 Book = _reflection.GeneratedProtocolMessageType('Book', (_message.Message,), {
   'DESCRIPTOR' : _BOOK,
   '__module__' : 'service_pb2'
-  # @@protoc_insertion_point(class_scope:gendocu.sdk_generator.v3.Book)
+  # @@protoc_insertion_point(class_scope:gendocu.example.library_app.Book)
   })
 _sym_db.RegisterMessage(Book)
 
 Author = _reflection.GeneratedProtocolMessageType('Author', (_message.Message,), {
   'DESCRIPTOR' : _AUTHOR,
   '__module__' : 'service_pb2'
-  # @@protoc_insertion_point(class_scope:gendocu.sdk_generator.v3.Author)
+  # @@protoc_insertion_point(class_scope:gendocu.example.library_app.Author)
   })
 _sym_db.RegisterMessage(Author)
 
@@ -234,17 +234,17 @@ DESCRIPTOR._options = None
 
 _BOOKSERVICE = _descriptor.ServiceDescriptor(
   name='BookService',
-  full_name='gendocu.sdk_generator.v3.BookService',
+  full_name='gendocu.example.library_app.BookService',
   file=DESCRIPTOR,
   index=0,
   serialized_options=None,
   create_key=_descriptor._internal_create_key,
-  serialized_start=342,
-  serialized_end=605,
+  serialized_start=351,
+  serialized_end=629,
   methods=[
   _descriptor.MethodDescriptor(
     name='ListBooks',
-    full_name='gendocu.sdk_generator.v3.BookService.ListBooks',
+    full_name='gendocu.example.library_app.BookService.ListBooks',
     index=0,
     containing_service=None,
     input_type=google_dot_protobuf_dot_empty__pb2._EMPTY,
@@ -254,7 +254,7 @@ _BOOKSERVICE = _descriptor.ServiceDescriptor(
   ),
   _descriptor.MethodDescriptor(
     name='DeleteBook',
-    full_name='gendocu.sdk_generator.v3.BookService.DeleteBook',
+    full_name='gendocu.example.library_app.BookService.DeleteBook',
     index=1,
     containing_service=None,
     input_type=_DELETEBOOKREQUEST,
@@ -264,7 +264,7 @@ _BOOKSERVICE = _descriptor.ServiceDescriptor(
   ),
   _descriptor.MethodDescriptor(
     name='CreateBook',
-    full_name='gendocu.sdk_generator.v3.BookService.CreateBook',
+    full_name='gendocu.example.library_app.BookService.CreateBook',
     index=2,
     containing_service=None,
     input_type=_BOOK,

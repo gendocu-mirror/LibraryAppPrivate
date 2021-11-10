@@ -17,17 +17,17 @@ class BookServiceStub(object):
             channel: A grpc.Channel.
         """
         self.ListBooks = channel.unary_unary(
-                '/gendocu.sdk_generator.v3.BookService/ListBooks',
+                '/gendocu.example.library_app.BookService/ListBooks',
                 request_serializer=google_dot_protobuf_dot_empty__pb2.Empty.SerializeToString,
                 response_deserializer=service__pb2.ListBookResponse.FromString,
                 )
         self.DeleteBook = channel.unary_unary(
-                '/gendocu.sdk_generator.v3.BookService/DeleteBook',
+                '/gendocu.example.library_app.BookService/DeleteBook',
                 request_serializer=service__pb2.DeleteBookRequest.SerializeToString,
                 response_deserializer=service__pb2.Book.FromString,
                 )
         self.CreateBook = channel.unary_unary(
-                '/gendocu.sdk_generator.v3.BookService/CreateBook',
+                '/gendocu.example.library_app.BookService/CreateBook',
                 request_serializer=service__pb2.Book.SerializeToString,
                 response_deserializer=service__pb2.Book.FromString,
                 )
@@ -78,7 +78,7 @@ def add_BookServiceServicer_to_server(servicer, server):
             ),
     }
     generic_handler = grpc.method_handlers_generic_handler(
-            'gendocu.sdk_generator.v3.BookService', rpc_method_handlers)
+            'gendocu.example.library_app.BookService', rpc_method_handlers)
     server.add_generic_rpc_handlers((generic_handler,))
 
 
@@ -98,7 +98,7 @@ class BookService(object):
             wait_for_ready=None,
             timeout=None,
             metadata=None):
-        return grpc.experimental.unary_unary(request, target, '/gendocu.sdk_generator.v3.BookService/ListBooks',
+        return grpc.experimental.unary_unary(request, target, '/gendocu.example.library_app.BookService/ListBooks',
             google_dot_protobuf_dot_empty__pb2.Empty.SerializeToString,
             service__pb2.ListBookResponse.FromString,
             options, channel_credentials,
@@ -115,7 +115,7 @@ class BookService(object):
             wait_for_ready=None,
             timeout=None,
             metadata=None):
-        return grpc.experimental.unary_unary(request, target, '/gendocu.sdk_generator.v3.BookService/DeleteBook',
+        return grpc.experimental.unary_unary(request, target, '/gendocu.example.library_app.BookService/DeleteBook',
             service__pb2.DeleteBookRequest.SerializeToString,
             service__pb2.Book.FromString,
             options, channel_credentials,
@@ -132,7 +132,7 @@ class BookService(object):
             wait_for_ready=None,
             timeout=None,
             metadata=None):
-        return grpc.experimental.unary_unary(request, target, '/gendocu.sdk_generator.v3.BookService/CreateBook',
+        return grpc.experimental.unary_unary(request, target, '/gendocu.example.library_app.BookService/CreateBook',
             service__pb2.Book.SerializeToString,
             service__pb2.Book.FromString,
             options, channel_credentials,

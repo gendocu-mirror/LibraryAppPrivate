@@ -7,13 +7,13 @@
 
 using grpc = global::Grpc.Core;
 
-namespace Gendocu.SdkGenerator.V3 {
+namespace Gendocu.Example.LibraryApp {
   /// <summary>
   /// BookService is a simple service that enables listing, creating, or removing the book.
   /// </summary>
   public static partial class BookService
   {
-    static readonly string __ServiceName = "gendocu.sdk_generator.v3.BookService";
+    static readonly string __ServiceName = "gendocu.example.library_app.BookService";
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static void __Helper_SerializeMessage(global::Google.Protobuf.IMessage message, grpc::SerializationContext context)
@@ -51,40 +51,40 @@ namespace Gendocu.SdkGenerator.V3 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Protobuf.WellKnownTypes.Empty> __Marshaller_google_protobuf_Empty = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Protobuf.WellKnownTypes.Empty.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Gendocu.SdkGenerator.V3.ListBookResponse> __Marshaller_gendocu_sdk_generator_v3_ListBookResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Gendocu.SdkGenerator.V3.ListBookResponse.Parser));
+    static readonly grpc::Marshaller<global::Gendocu.Example.LibraryApp.ListBookResponse> __Marshaller_gendocu_example_library_app_ListBookResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Gendocu.Example.LibraryApp.ListBookResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Gendocu.SdkGenerator.V3.DeleteBookRequest> __Marshaller_gendocu_sdk_generator_v3_DeleteBookRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Gendocu.SdkGenerator.V3.DeleteBookRequest.Parser));
+    static readonly grpc::Marshaller<global::Gendocu.Example.LibraryApp.DeleteBookRequest> __Marshaller_gendocu_example_library_app_DeleteBookRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Gendocu.Example.LibraryApp.DeleteBookRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Gendocu.SdkGenerator.V3.Book> __Marshaller_gendocu_sdk_generator_v3_Book = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Gendocu.SdkGenerator.V3.Book.Parser));
+    static readonly grpc::Marshaller<global::Gendocu.Example.LibraryApp.Book> __Marshaller_gendocu_example_library_app_Book = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Gendocu.Example.LibraryApp.Book.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Google.Protobuf.WellKnownTypes.Empty, global::Gendocu.SdkGenerator.V3.ListBookResponse> __Method_ListBooks = new grpc::Method<global::Google.Protobuf.WellKnownTypes.Empty, global::Gendocu.SdkGenerator.V3.ListBookResponse>(
+    static readonly grpc::Method<global::Google.Protobuf.WellKnownTypes.Empty, global::Gendocu.Example.LibraryApp.ListBookResponse> __Method_ListBooks = new grpc::Method<global::Google.Protobuf.WellKnownTypes.Empty, global::Gendocu.Example.LibraryApp.ListBookResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
         "ListBooks",
         __Marshaller_google_protobuf_Empty,
-        __Marshaller_gendocu_sdk_generator_v3_ListBookResponse);
+        __Marshaller_gendocu_example_library_app_ListBookResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Gendocu.SdkGenerator.V3.DeleteBookRequest, global::Gendocu.SdkGenerator.V3.Book> __Method_DeleteBook = new grpc::Method<global::Gendocu.SdkGenerator.V3.DeleteBookRequest, global::Gendocu.SdkGenerator.V3.Book>(
+    static readonly grpc::Method<global::Gendocu.Example.LibraryApp.DeleteBookRequest, global::Gendocu.Example.LibraryApp.Book> __Method_DeleteBook = new grpc::Method<global::Gendocu.Example.LibraryApp.DeleteBookRequest, global::Gendocu.Example.LibraryApp.Book>(
         grpc::MethodType.Unary,
         __ServiceName,
         "DeleteBook",
-        __Marshaller_gendocu_sdk_generator_v3_DeleteBookRequest,
-        __Marshaller_gendocu_sdk_generator_v3_Book);
+        __Marshaller_gendocu_example_library_app_DeleteBookRequest,
+        __Marshaller_gendocu_example_library_app_Book);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Gendocu.SdkGenerator.V3.Book, global::Gendocu.SdkGenerator.V3.Book> __Method_CreateBook = new grpc::Method<global::Gendocu.SdkGenerator.V3.Book, global::Gendocu.SdkGenerator.V3.Book>(
+    static readonly grpc::Method<global::Gendocu.Example.LibraryApp.Book, global::Gendocu.Example.LibraryApp.Book> __Method_CreateBook = new grpc::Method<global::Gendocu.Example.LibraryApp.Book, global::Gendocu.Example.LibraryApp.Book>(
         grpc::MethodType.Unary,
         __ServiceName,
         "CreateBook",
-        __Marshaller_gendocu_sdk_generator_v3_Book,
-        __Marshaller_gendocu_sdk_generator_v3_Book);
+        __Marshaller_gendocu_example_library_app_Book,
+        __Marshaller_gendocu_example_library_app_Book);
 
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
     {
-      get { return global::Gendocu.SdkGenerator.V3.ServiceReflection.Descriptor.Services[0]; }
+      get { return global::Gendocu.Example.LibraryApp.ServiceReflection.Descriptor.Services[0]; }
     }
 
     /// <summary>Base class for server-side implementations of BookService</summary>
@@ -98,7 +98,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="context">The context of the server-side call handler being invoked.</param>
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Gendocu.SdkGenerator.V3.ListBookResponse> ListBooks(global::Google.Protobuf.WellKnownTypes.Empty request, grpc::ServerCallContext context)
+      public virtual global::System.Threading.Tasks.Task<global::Gendocu.Example.LibraryApp.ListBookResponse> ListBooks(global::Google.Protobuf.WellKnownTypes.Empty request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -110,7 +110,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="context">The context of the server-side call handler being invoked.</param>
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Gendocu.SdkGenerator.V3.Book> DeleteBook(global::Gendocu.SdkGenerator.V3.DeleteBookRequest request, grpc::ServerCallContext context)
+      public virtual global::System.Threading.Tasks.Task<global::Gendocu.Example.LibraryApp.Book> DeleteBook(global::Gendocu.Example.LibraryApp.DeleteBookRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -122,7 +122,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="context">The context of the server-side call handler being invoked.</param>
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Gendocu.SdkGenerator.V3.Book> CreateBook(global::Gendocu.SdkGenerator.V3.Book request, grpc::ServerCallContext context)
+      public virtual global::System.Threading.Tasks.Task<global::Gendocu.Example.LibraryApp.Book> CreateBook(global::Gendocu.Example.LibraryApp.Book request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -165,7 +165,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="cancellationToken">An optional token for canceling the call.</param>
       /// <returns>The response received from the server.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Gendocu.SdkGenerator.V3.ListBookResponse ListBooks(global::Google.Protobuf.WellKnownTypes.Empty request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      public virtual global::Gendocu.Example.LibraryApp.ListBookResponse ListBooks(global::Google.Protobuf.WellKnownTypes.Empty request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
       {
         return ListBooks(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
@@ -176,7 +176,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="options">The options for the call.</param>
       /// <returns>The response received from the server.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Gendocu.SdkGenerator.V3.ListBookResponse ListBooks(global::Google.Protobuf.WellKnownTypes.Empty request, grpc::CallOptions options)
+      public virtual global::Gendocu.Example.LibraryApp.ListBookResponse ListBooks(global::Google.Protobuf.WellKnownTypes.Empty request, grpc::CallOptions options)
       {
         return CallInvoker.BlockingUnaryCall(__Method_ListBooks, null, options, request);
       }
@@ -189,7 +189,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="cancellationToken">An optional token for canceling the call.</param>
       /// <returns>The call object.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Gendocu.SdkGenerator.V3.ListBookResponse> ListBooksAsync(global::Google.Protobuf.WellKnownTypes.Empty request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      public virtual grpc::AsyncUnaryCall<global::Gendocu.Example.LibraryApp.ListBookResponse> ListBooksAsync(global::Google.Protobuf.WellKnownTypes.Empty request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
       {
         return ListBooksAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
@@ -200,7 +200,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="options">The options for the call.</param>
       /// <returns>The call object.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Gendocu.SdkGenerator.V3.ListBookResponse> ListBooksAsync(global::Google.Protobuf.WellKnownTypes.Empty request, grpc::CallOptions options)
+      public virtual grpc::AsyncUnaryCall<global::Gendocu.Example.LibraryApp.ListBookResponse> ListBooksAsync(global::Google.Protobuf.WellKnownTypes.Empty request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_ListBooks, null, options, request);
       }
@@ -213,7 +213,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="cancellationToken">An optional token for canceling the call.</param>
       /// <returns>The response received from the server.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Gendocu.SdkGenerator.V3.Book DeleteBook(global::Gendocu.SdkGenerator.V3.DeleteBookRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      public virtual global::Gendocu.Example.LibraryApp.Book DeleteBook(global::Gendocu.Example.LibraryApp.DeleteBookRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
       {
         return DeleteBook(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
@@ -224,7 +224,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="options">The options for the call.</param>
       /// <returns>The response received from the server.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Gendocu.SdkGenerator.V3.Book DeleteBook(global::Gendocu.SdkGenerator.V3.DeleteBookRequest request, grpc::CallOptions options)
+      public virtual global::Gendocu.Example.LibraryApp.Book DeleteBook(global::Gendocu.Example.LibraryApp.DeleteBookRequest request, grpc::CallOptions options)
       {
         return CallInvoker.BlockingUnaryCall(__Method_DeleteBook, null, options, request);
       }
@@ -237,7 +237,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="cancellationToken">An optional token for canceling the call.</param>
       /// <returns>The call object.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Gendocu.SdkGenerator.V3.Book> DeleteBookAsync(global::Gendocu.SdkGenerator.V3.DeleteBookRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      public virtual grpc::AsyncUnaryCall<global::Gendocu.Example.LibraryApp.Book> DeleteBookAsync(global::Gendocu.Example.LibraryApp.DeleteBookRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
       {
         return DeleteBookAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
@@ -248,7 +248,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="options">The options for the call.</param>
       /// <returns>The call object.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Gendocu.SdkGenerator.V3.Book> DeleteBookAsync(global::Gendocu.SdkGenerator.V3.DeleteBookRequest request, grpc::CallOptions options)
+      public virtual grpc::AsyncUnaryCall<global::Gendocu.Example.LibraryApp.Book> DeleteBookAsync(global::Gendocu.Example.LibraryApp.DeleteBookRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_DeleteBook, null, options, request);
       }
@@ -261,7 +261,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="cancellationToken">An optional token for canceling the call.</param>
       /// <returns>The response received from the server.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Gendocu.SdkGenerator.V3.Book CreateBook(global::Gendocu.SdkGenerator.V3.Book request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      public virtual global::Gendocu.Example.LibraryApp.Book CreateBook(global::Gendocu.Example.LibraryApp.Book request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
       {
         return CreateBook(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
@@ -272,7 +272,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="options">The options for the call.</param>
       /// <returns>The response received from the server.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Gendocu.SdkGenerator.V3.Book CreateBook(global::Gendocu.SdkGenerator.V3.Book request, grpc::CallOptions options)
+      public virtual global::Gendocu.Example.LibraryApp.Book CreateBook(global::Gendocu.Example.LibraryApp.Book request, grpc::CallOptions options)
       {
         return CallInvoker.BlockingUnaryCall(__Method_CreateBook, null, options, request);
       }
@@ -285,7 +285,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="cancellationToken">An optional token for canceling the call.</param>
       /// <returns>The call object.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Gendocu.SdkGenerator.V3.Book> CreateBookAsync(global::Gendocu.SdkGenerator.V3.Book request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      public virtual grpc::AsyncUnaryCall<global::Gendocu.Example.LibraryApp.Book> CreateBookAsync(global::Gendocu.Example.LibraryApp.Book request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
       {
         return CreateBookAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
@@ -296,7 +296,7 @@ namespace Gendocu.SdkGenerator.V3 {
       /// <param name="options">The options for the call.</param>
       /// <returns>The call object.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Gendocu.SdkGenerator.V3.Book> CreateBookAsync(global::Gendocu.SdkGenerator.V3.Book request, grpc::CallOptions options)
+      public virtual grpc::AsyncUnaryCall<global::Gendocu.Example.LibraryApp.Book> CreateBookAsync(global::Gendocu.Example.LibraryApp.Book request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_CreateBook, null, options, request);
       }
@@ -326,9 +326,9 @@ namespace Gendocu.SdkGenerator.V3 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     public static void BindService(grpc::ServiceBinderBase serviceBinder, BookServiceBase serviceImpl)
     {
-      serviceBinder.AddMethod(__Method_ListBooks, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Protobuf.WellKnownTypes.Empty, global::Gendocu.SdkGenerator.V3.ListBookResponse>(serviceImpl.ListBooks));
-      serviceBinder.AddMethod(__Method_DeleteBook, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Gendocu.SdkGenerator.V3.DeleteBookRequest, global::Gendocu.SdkGenerator.V3.Book>(serviceImpl.DeleteBook));
-      serviceBinder.AddMethod(__Method_CreateBook, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Gendocu.SdkGenerator.V3.Book, global::Gendocu.SdkGenerator.V3.Book>(serviceImpl.CreateBook));
+      serviceBinder.AddMethod(__Method_ListBooks, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Protobuf.WellKnownTypes.Empty, global::Gendocu.Example.LibraryApp.ListBookResponse>(serviceImpl.ListBooks));
+      serviceBinder.AddMethod(__Method_DeleteBook, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Gendocu.Example.LibraryApp.DeleteBookRequest, global::Gendocu.Example.LibraryApp.Book>(serviceImpl.DeleteBook));
+      serviceBinder.AddMethod(__Method_CreateBook, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Gendocu.Example.LibraryApp.Book, global::Gendocu.Example.LibraryApp.Book>(serviceImpl.CreateBook));
     }
 
   }
